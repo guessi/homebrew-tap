@@ -5,24 +5,24 @@ class EksManagedNodeGroups < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/guessi/eks-managed-node-groups/releases/download/v1.9.0/eks-managed-node-groups-Darwin-arm64.tar.gz"
-      sha256 "cd542819c64516a212ad3e5cd333f3890184fe1db70dc91f725934b40f823c04"
+      url "https://github.com/guessi/eks-managed-node-groups/releases/download/v1.10.0/eks-managed-node-groups-Darwin-arm64.tar.gz"
+      sha256 "da76c79b7b722eacff31d5fde57358cd161e08cba55e1a42b88c022aa7a65e52"
     end
     on_intel do
-      url "https://github.com/guessi/eks-managed-node-groups/releases/download/v1.9.0/eks-managed-node-groups-Darwin-x86_64.tar.gz"
-      sha256 "412c184872abd172a6d38643092794a84b9e22760387945b4bab64ee05665690"
+      url "https://github.com/guessi/eks-managed-node-groups/releases/download/v1.10.0/eks-managed-node-groups-Darwin-x86_64.tar.gz"
+      sha256 "fe0b765b0227c861417a2b41998e36ad2d7e9fbaf16967f139a75153f6f4db35"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/guessi/eks-managed-node-groups/releases/download/v1.9.0/eks-managed-node-groups-Linux-arm64.tar.gz"
-      sha256 "ef26642d456778aae1fa06d0aaaa93460fc81a823bd1bdd91c0f892ac2c25ac6"
+      url "https://github.com/guessi/eks-managed-node-groups/releases/download/v1.10.0/eks-managed-node-groups-Linux-arm64.tar.gz"
+      sha256 "bf2593c1c1e36ccf9d1982379b2f4fd23bbb58f97af5f3d4ea13f24b3d9f4091"
     end
 
     on_intel do
-      url "https://github.com/guessi/eks-managed-node-groups/releases/download/v1.9.0/eks-managed-node-groups-Linux-x86_64.tar.gz"
-      sha256 "5ee547a8afb34f87bf80279e6ef7ff8a31d719c0c7aeaeea5c6fba27afbba3da"
+      url "https://github.com/guessi/eks-managed-node-groups/releases/download/v1.10.0/eks-managed-node-groups-Linux-x86_64.tar.gz"
+      sha256 "669d625ae9e64de9451ca515caca985b27460046a6ed9644edc78d4b62f2c338"
     end
   end
 
