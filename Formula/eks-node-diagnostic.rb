@@ -5,24 +5,24 @@ class EksNodeDiagnostic < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/guessi/eks-node-diagnostic/releases/download/v1.14.0/eks-node-diagnostic-Darwin-arm64.tar.gz"
-      sha256 "9d274c517e377b928034c40b16aa3665fe062191d9214d2d4ba91913c01f9455"
+      url "https://github.com/guessi/eks-node-diagnostic/releases/download/v1.15.0/eks-node-diagnostic-Darwin-arm64.tar.gz"
+      sha256 "edb2d9951edc25639782e85a187ce8e96d19848607854458a81ecd0e1dd2c15e"
     end
     on_intel do
-      url "https://github.com/guessi/eks-node-diagnostic/releases/download/v1.14.0/eks-node-diagnostic-Darwin-x86_64.tar.gz"
-      sha256 "18a77dae96c5a02dad38766dffa053f308a2aabdbfd232eea41c1ab48efa755c"
+      url "https://github.com/guessi/eks-node-diagnostic/releases/download/v1.15.0/eks-node-diagnostic-Darwin-x86_64.tar.gz"
+      sha256 "44dd47a181724e6704fc37791a17f89ca82ac9071c7783a755322903bbb02cc6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/guessi/eks-node-diagnostic/releases/download/v1.14.0/eks-node-diagnostic-Linux-arm64.tar.gz"
-      sha256 "b46ae890fb622404e2898adee51c6aa02e1c7c5893a2d1caf226241be90ee797"
+      url "https://github.com/guessi/eks-node-diagnostic/releases/download/v1.15.0/eks-node-diagnostic-Linux-arm64.tar.gz"
+      sha256 "e7f48df8cae5df2237f65993feeda20f6bd54a07725ce819af028bf614960d5c"
     end
 
     on_intel do
-      url "https://github.com/guessi/eks-node-diagnostic/releases/download/v1.14.0/eks-node-diagnostic-Linux-x86_64.tar.gz"
-      sha256 "5cadbcbb545ef9f0a3109b784c3b8a61921705b459c1b6ea2d2b29ea5ef5dce3"
+      url "https://github.com/guessi/eks-node-diagnostic/releases/download/v1.15.0/eks-node-diagnostic-Linux-x86_64.tar.gz"
+      sha256 "0430aca8f86212c6d9677049ed08a78f39503b056119b5d488df20659960dea4"
     end
   end
 

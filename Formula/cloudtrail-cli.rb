@@ -5,24 +5,24 @@ class CloudtrailCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/guessi/cloudtrail-cli/releases/download/v1.10.0/cloudtrail-cli-Darwin-arm64.tar.gz"
-      sha256 "50ab13f043b7149eb55cdbb4bc2392bf3fddd1b7c027fae8e86db6b8e03ad557"
+      url "https://github.com/guessi/cloudtrail-cli/releases/download/v1.11.0/cloudtrail-cli-Darwin-arm64.tar.gz"
+      sha256 "5ffa3b1b02326ab81162aaa58404f3c8288ca0ad810d8ab3b10db849c8a01e7f"
     end
     on_intel do
-      url "https://github.com/guessi/cloudtrail-cli/releases/download/v1.10.0/cloudtrail-cli-Darwin-x86_64.tar.gz"
-      sha256 "876ca76bc91bbfdcb8ebad8e5241be122329b3621acea4a5e1d4dce2eccc7086"
+      url "https://github.com/guessi/cloudtrail-cli/releases/download/v1.11.0/cloudtrail-cli-Darwin-x86_64.tar.gz"
+      sha256 "1e6c46e48d864c437fe44073038df9ed91f03ebea541aa5af6b6f972485390f5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/guessi/cloudtrail-cli/releases/download/v1.10.0/cloudtrail-cli-Linux-arm64.tar.gz"
-      sha256 "8371874d797376b84c3bd2330eb8f46e54e318be1a626efc13671c1d11b1e89f"
+      url "https://github.com/guessi/cloudtrail-cli/releases/download/v1.11.0/cloudtrail-cli-Linux-arm64.tar.gz"
+      sha256 "5326e71aa996eb57b61aa06a5f299b9e7b69f39c524f3a0c082c2b549a38ce37"
     end
 
     on_intel do
-      url "https://github.com/guessi/cloudtrail-cli/releases/download/v1.10.0/cloudtrail-cli-Linux-x86_64.tar.gz"
-      sha256 "801c142602a95da1a7d46e3a25728d91d0b8c062422beae2b5fb0caf4c14ebfc"
+      url "https://github.com/guessi/cloudtrail-cli/releases/download/v1.11.0/cloudtrail-cli-Linux-x86_64.tar.gz"
+      sha256 "aff5981197f2d87bd5516b470636d5750067faddc4f48baeae9ef2aac34ad8c3"
     end
   end
 
